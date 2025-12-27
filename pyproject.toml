@@ -1,0 +1,11 @@
+[project]
+name = "pythonproject1-learningtorch"
+version = "0.1.0"
+description = "I'm revising pytorch"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "numpy>=2.4.0",
+    "torch>=2.9.1",
+    "torchvision>=0.24.1",
+]
